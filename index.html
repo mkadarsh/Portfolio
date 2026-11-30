@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Adarsh M K - AI evaluation, software QA, machine learning, and full-stack development professional.">
-    <title>Adarsh M K - AI Evaluation & Software Professional</title>
+    <meta name="description" content="Adarsh M K - AI safety and evaluation, generative AI, causal AI, and full-stack development professional.">
+    <title>Adarsh M K - AI Safety & Full-Stack Professional</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -17,13 +17,17 @@
                     <span class="logo-text">AMK</span>
                 </div>
                 <ul class="nav-menu" id="navMenu">
-                    <li><a href="#home" class="nav-link">Home</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#skills" class="nav-link">Skills</a></li>
-                    <li><a href="#projects" class="nav-link">Projects</a></li>
-                    <li><a href="#experience" class="nav-link">Experience</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#home" class="nav-link" data-i18n="navHome">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="navAbout">About</a></li>
+                    <li><a href="#skills" class="nav-link" data-i18n="navSkills">Skills</a></li>
+                    <li><a href="#projects" class="nav-link" data-i18n="navProjects">Projects</a></li>
+                    <li><a href="#experience" class="nav-link" data-i18n="navExperience">Experience</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="navContact">Contact</a></li>
                 </ul>
+                <div class="language-switcher" aria-label="Language">
+                    <button type="button" class="language-option active" data-language="en" aria-pressed="true">EN</button>
+                    <button type="button" class="language-option" data-language="ja" aria-pressed="false">日本語</button>
+                </div>
                 <div class="hamburger" id="hamburger">
                     <span></span>
                     <span></span>
@@ -38,16 +42,16 @@
         <div class="container">
             <div class="hero-content">
                 <div class="hero-text">
-                    <h1>Hi, I'm <span class="highlight">Adarsh M K</span></h1>
-                    <p class="subtitle">AI Evaluation | Software QA | Junior IT & Application Support</p>
-                    <p class="description">
+                    <h1><span data-i18n="heroGreeting">Hi, I'm</span> <span class="highlight">Adarsh M K</span></h1>
+                    <p class="subtitle" data-i18n="heroSubtitle">AI Safety & Evaluation | Generative AI | Causal AI | Full-Stack Development</p>
+                    <p class="description" data-i18n="heroDescription">
                         AI and software professional experienced in LLM safety evaluation, adversarial red teaming,
                         human-in-the-loop AI operations, machine learning, and API-driven application development.
                     </p>
                     <div class="cta-buttons">
-                        <a href="#projects" class="btn btn-primary">View My Work</a>
-                        <a href="ADARSH_M_K.pdf" class="btn btn-secondary" download>Download Resume</a>
-                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                        <a href="#projects" class="btn btn-primary" data-i18n="heroWork">View My Work</a>
+                        <a href="Adarsh_M_K_Resume.pdf" class="btn btn-secondary" download data-i18n="heroResume">Download Resume</a>
+                        <a href="#contact" class="btn btn-secondary" data-i18n="heroContact">Get In Touch</a>
                     </div>
                     <div class="social-links">
                         <a href="https://github.com/mkadarsh/" target="_blank" title="GitHub">
@@ -78,49 +82,49 @@
     <!-- About Section -->
     <section id="about" class="about">
         <div class="container">
-            <h2 class="section-title">About Me</h2>
+            <h2 class="section-title" data-i18n="aboutTitle">About Me</h2>
             <div class="about-content">
                 <div class="about-text">
-                    <p>
+                    <p data-i18n="aboutOne">
                         I'm an AI and software professional focused on LLM evaluation, software quality, machine learning,
                         and full-stack development. I evaluate model behaviour against defined criteria, analyse multilingual
                         prompts, document failure patterns, and build API-driven applications.
                     </p>
-                    <p>
+                    <p data-i18n="aboutTwo">
                         My project work spans causal inference for personalised pricing, multimodal forecasting for quantitative
                         finance, retrieval-augmented AI systems, and production web platforms. I enjoy turning complex
                         technical problems into reliable, measurable solutions.
                     </p>
                     <p>
-                        <strong>Focused on analytical reasoning, quality assurance, and reliable AI systems.</strong>
+                        <strong data-i18n="aboutFocus">Focused on analytical reasoning, quality assurance, and reliable AI systems.</strong>
                     </p>
                     <div class="about-stats">
                         <div class="stat">
                             <h3>7</h3>
-                            <p>Selected Projects</p>
+                            <p data-i18n="statProjects">Selected Projects</p>
                         </div>
                         <div class="stat">
-                            <h3>4</h3>
-                            <p>Professional Roles</p>
+                            <h3>5</h3>
+                            <p data-i18n="statRoles">Professional Roles</p>
                         </div>
                         <div class="stat">
                             <h3>1</h3>
-                            <p>Research Publication</p>
+                            <p data-i18n="statPublication">Research Publication</p>
                         </div>
                     </div>
                 </div>
                 <div class="about-details">
                     <div class="detail-box">
-                        <h3>Education</h3>
+                        <h3 data-i18n="educationTitle">Education</h3>
                         <p><strong>MSc, Software Technology</strong><br>
                         St Aloysius Institute of Management & IT (AIMIT), Mangalore<br>
-                        GPA: 8.3/10.0 | Aug 2023 - Aug 2025</p>
+                        CGPA: 8.3/10 | Aug 2023 - Aug 2025</p>
                         <p><strong>BSc, Computer Science</strong><br>
                         St. Pius X College Rajapuram, Kasaragod<br>
-                        GPA: 6.8/10.0 | Mar 2019 - Mar 2022</p>
+                        CGPA: 6.8/10 | Mar 2019 - Mar 2022</p>
                     </div>
                     <div class="detail-box">
-                        <h3>Location & Languages</h3>
+                        <h3 data-i18n="locationTitle">Location & Languages</h3>
                         <p><strong>📍</strong> Kasaragod, Kerala, India 671531</p>
                         <ul class="languages">
                             <li>🇬🇧 English (Advanced)</li>
@@ -137,13 +141,14 @@
     <!-- Skills Section -->
     <section id="skills" class="skills">
         <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
+            <h2 class="section-title" data-i18n="skillsTitle">Technical Skills</h2>
             <div class="skills-grid">
                 <div class="skill-category">
-                    <h3>Programming Languages</h3>
+                    <h3 data-i18n="skillProgramming">Programming Languages</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Python</span>
                         <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
                         <span class="skill-tag">Java</span>
                         <span class="skill-tag">C++</span>
                         <span class="skill-tag">C#</span>
@@ -151,26 +156,30 @@
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h3>Web Technologies</h3>
+                    <h3 data-i18n="skillWeb">Web Technologies</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">React.js</span>
                         <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Next.js</span>
                         <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">ASP.NET/.NET</span>
                         <span class="skill-tag">HTML/CSS</span>
                         <span class="skill-tag">Bootstrap</span>
                         <span class="skill-tag">Tailwind CSS</span>
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h3>Databases</h3>
+                    <h3 data-i18n="skillDatabases">Databases</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">MySQL</span>
                         <span class="skill-tag">MongoDB</span>
-                        <span class="skill-tag">Oracle</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">SQL Server</span>
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h3>AI Safety & Evaluation</h3>
+                    <h3 data-i18n="skillSafety">AI Safety & Evaluation</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">LLM Evaluation</span>
                         <span class="skill-tag">Adversarial Red Teaming</span>
@@ -181,7 +190,7 @@
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h3>Generative AI & NLP</h3>
+                    <h3 data-i18n="skillGenerative">Generative AI & NLP</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">LLMs</span>
                         <span class="skill-tag">RAG</span>
@@ -196,7 +205,7 @@
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h3>Machine Learning & Data</h3>
+                    <h3 data-i18n="skillML">Machine Learning & Data</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">scikit-learn</span>
                         <span class="skill-tag">Predictive Modelling</span>
@@ -208,7 +217,7 @@
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h3>Causal AI & Quant Finance</h3>
+                    <h3 data-i18n="skillCausal">Causal AI & Quant Finance</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Double Machine Learning</span>
                         <span class="skill-tag">Causal Inference</span>
@@ -218,7 +227,7 @@
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h3>Databases, Cloud & Tools</h3>
+                    <h3 data-i18n="skillCloud">Databases, Cloud & Tools</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">PostgreSQL</span>
                         <span class="skill-tag">SQL Server</span>
@@ -233,7 +242,7 @@
                     </div>
                 </div>
                 <div class="skill-category">
-                    <h3>Soft Skills</h3>
+                    <h3 data-i18n="skillSoft">Soft Skills</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Leadership</span>
                         <span class="skill-tag">Analytical Reasoning</span>
@@ -253,14 +262,14 @@
     <!-- Projects Section -->
     <section id="projects" class="projects">
         <div class="container">
-            <h2 class="section-title">Selected Projects</h2>
+            <h2 class="section-title" data-i18n="projectsTitle">Selected Projects</h2>
             <div class="projects-grid">
                 <div class="project-card">
                     <div class="project-image"><div class="project-icon"><i class="fas fa-chart-line"></i></div></div>
                     <div class="project-content">
                         <h3>EconoCausal - Causal AI for Dynamic Pricing</h3>
-                        <p class="project-date">Oct 2026 - Nov 2026</p>
-                        <p class="project-description">Causal AI platform using Double Machine Learning to estimate individual treatment effects and optimise personalised discount allocation under budget constraints.</p>
+                        <p class="project-date">Causal AI</p>
+                        <p class="project-description" data-i18n="projectEcono">Causal AI platform using Double Machine Learning to estimate individual treatment effects and optimise personalised discount allocation under budget constraints.</p>
                         <div class="project-tech"><span>Python</span><span>EconML</span><span>DoWhy</span><span>FastAPI</span><span>React</span><span>Plotly</span></div>
                     </div>
                 </div>
@@ -268,8 +277,8 @@
                     <div class="project-image"><div class="project-icon"><i class="fas fa-wave-square"></i></div></div>
                     <div class="project-content">
                         <h3>QuantFormer - Order Book & Sentiment Transformer</h3>
-                        <p class="project-date">Aug 2026 - Oct 2026</p>
-                        <p class="project-description">Multimodal quantitative finance prototype combining L2 order-book data and financial-news sentiment to forecast short-term market movements.</p>
+                        <p class="project-date">Quantitative Finance</p>
+                        <p class="project-description" data-i18n="projectQuant">Multimodal quantitative finance prototype combining L2 order-book data and financial-news sentiment to forecast short-term market movements.</p>
                         <div class="project-tech"><span>PyTorch</span><span>TFT</span><span>FinBERT</span><span>Apache Kafka</span><span>FastAPI</span><span>Docker</span></div>
                     </div>
                 </div>
@@ -277,8 +286,8 @@
                     <div class="project-image"><div class="project-icon"><i class="fas fa-file-lines"></i></div></div>
                     <div class="project-content">
                         <h3>Agentic AI Document Review System</h3>
-                        <p class="project-date">Apr 2026 - May 2026</p>
-                        <p class="project-description">Multi-agent Writer + Critic workflow that converts unstructured text into structured assets with critique-and-rewrite guardrails, JWT authentication, and Docker deployment.</p>
+                        <p class="project-date">Agentic AI</p>
+                        <p class="project-description" data-i18n="projectAgentic">LangGraph Writer-Critic workflow with automated critique-and-rewrite guardrails, JWT authentication, and Docker deployment.</p>
                         <div class="project-tech"><span>FastAPI</span><span>LangGraph</span><span>Next.js</span><span>PostgreSQL</span><span>Docker</span></div>
                     </div>
                 </div>
@@ -286,18 +295,17 @@
                     <div class="project-image"><div class="project-icon"><i class="fas fa-graduation-cap"></i></div></div>
                     <div class="project-content">
                         <h3>Educational Tutor & Adaptive Learning Platform</h3>
-                        <p class="project-date">May 2026 - Jun 2026</p>
-                        <p class="project-description">Grounded learning platform with conversational memory, real-time vector search, modular vector stores, and fallback triggers for ungrounded prompts.</p>
-                        <div class="project-tech"><span>FastAPI</span><span>LlamaIndex</span><span>LangChain</span><span>React</span><span>PostgreSQL</span></div>
+                        <p class="project-date">Generative AI</p>
+                        <p class="project-description" data-i18n="projectTutor">Context-aware tutoring with conversational memory, vector-search adapters, and fallback handling for ungrounded prompts.</p>
+                        <div class="project-tech"><span>FastAPI</span><span>LlamaIndex</span><span>LangChain</span><span>React</span><span>PostgreSQL</span><span>ChromaDB</span><span>Pinecone</span></div>
                     </div>
                 </div>
                 <div class="project-card">
                     <div class="project-image"><div class="project-icon"><i class="fas fa-utensils"></i></div></div>
                     <div class="project-content">
                         <h3>SmartCafe Web Ecosystem</h3>
-                        <p class="project-date">Mar 2026 - Apr 2026</p>
-                        <p class="project-description">QR-based micro-ordering suite with instant menu streaming, asynchronous ticket processing, real-time synchronisation, and Stripe payments.</p>
-                        <div class="project-tech"><span>React.js</span><span>Tailwind CSS</span><span>FastAPI</span><span>MongoDB</span><span>Socket.IO</span><span>Stripe</span></div>
+                        <p class="project-description" data-i18n="projectCafe">QR-based ordering platform with menu access, real-time order synchronisation, and payment integration.</p>
+                        <div class="project-tech"><span>React.js</span><span>Tailwind CSS</span><span>FastAPI</span><span>MongoDB</span><span>Socket.IO</span></div>
                         <a href="https://github.com/mkadarsh/SmartCafe" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>
                     </div>
                 </div>
@@ -305,8 +313,7 @@
                     <div class="project-image"><div class="project-icon"><i class="fas fa-industry"></i></div></div>
                     <div class="project-content">
                         <h3>Manufacturing Company Management System</h3>
-                        <p class="project-date">Apr 2025 - Jul 2025</p>
-                        <p class="project-description">Enterprise portal for factory inventory, batch processing, personnel shifts, order workflows, and real-time analytics.</p>
+                        <p class="project-description" data-i18n="projectManufacturing">Portal for inventory, batch processing, staff shifts, order workflows, and visual analytics.</p>
                         <div class="project-tech"><span>React</span><span>TypeScript</span><span>Node.js</span><span>Express.js</span><span>MySQL</span><span>Chart.js</span></div>
                         <a href="https://github.com/mkadarsh/Manufacturing-Company-Management-System" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>
                     </div>
@@ -315,8 +322,7 @@
                     <div class="project-image"><div class="project-icon"><i class="fas fa-robot"></i></div></div>
                     <div class="project-content">
                         <h3>VacciBot - Intelligent Healthcare Chatbot</h3>
-                        <p class="project-date">Feb 2024 - Sep 2024</p>
-                        <p class="project-description">Factual assistant using retrieval-augmented generation over medical databases to answer immunisation queries.</p>
+                        <p class="project-description" data-i18n="projectVacci">Retrieval-augmented chatbot that answers vaccine-information queries using medical knowledge sources.</p>
                         <div class="project-tech"><span>Python</span><span>LangChain</span><span>ChromaDB</span><span>Quart</span><span>React</span></div>
                     </div>
                 </div>
@@ -327,7 +333,7 @@
     <!-- Experience Section -->
     <section id="experience" class="experience">
         <div class="container">
-            <h2 class="section-title">Work Experience</h2>
+            <h2 class="section-title" data-i18n="experienceTitle">Work Experience</h2>
             <div class="timeline">
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
@@ -336,9 +342,9 @@
                         <p class="company">Mercor USA · Remote, Contract</p>
                         <p class="date">JUL 2026 - OCT 2026</p>
                         <ul>
-                            <li>Evaluated LLM responses with multi-turn Malayalam and code-switching prompts to probe safety behaviour</li>
-                            <li>Assessed response pairs for harmful-content failures, security risks, and over-refusal behaviour</li>
-                            <li>Documented logic failures, inconsistent responses, and behavioural deviations in concise evaluation notes</li>
+                            <li data-i18n="expMercor1">Evaluated LLM responses with multi-turn Malayalam and code-switching prompts to probe safety behaviour</li>
+                            <li data-i18n="expMercor2">Assessed response pairs for harmful-content failures, security risks, and over-refusal behaviour</li>
+                            <li data-i18n="expMercor3">Documented logic failures, inconsistent responses, and behavioural deviations in concise evaluation notes</li>
                         </ul>
                     </div>
                 </div>
@@ -350,10 +356,10 @@
                         <p class="company">Infotact Solutions Pvt. Ltd. · Bangalore, India</p>
                         <p class="date">AUG 2026 - NOV 2026</p>
                         <ul>
-                            <li>Designed predictive ML pipelines with Python and scikit-learn, improving prediction accuracy by 28%</li>
-                            <li>Automated cleaning, feature engineering, and EDA for 1M+ records, reducing extraction time by 30%</li>
-                            <li>Built PyTorch and TensorFlow time-series models, reducing mean absolute error by 18%</li>
-                            <li>Integrated models into FastAPI and Docker services, optimising inference latency by 45 ms</li>
+                            <li data-i18n="expData1">Developed Python/scikit-learn predictive pipelines, improving project prediction accuracy by 28%</li>
+                            <li data-i18n="expData2">Automated cleaning, feature engineering, and EDA across 1M+ records, reducing feature-extraction time by 30%</li>
+                            <li data-i18n="expData3">Built forecasting models with PyTorch/TensorFlow, reducing MAE by 18%</li>
+                            <li data-i18n="expData4">Integrated models with FastAPI and Docker</li>
                         </ul>
                     </div>
                 </div>
@@ -365,9 +371,8 @@
                         <p class="company">Infotact Solutions Pvt. Ltd. · Bangalore, India</p>
                         <p class="date">APR 2026 - JUN 2026</p>
                         <ul>
-                            <li>Architected production Generative AI solutions, improving operational pipeline automation by 35%</li>
-                            <li>Built LLM-powered RAG systems achieving 94% factual accuracy on complex queries</li>
-                            <li>Developed Python, LangChain, Hugging Face, and PyTorch pipelines, optimising embedding latency by 20%</li>
+                            <li data-i18n="expGen1">Built LLM workflows using Python, RAG, embeddings, LangChain, Hugging Face, and PyTorch</li>
+                            <li data-i18n="expGen2">Contributed to AI pipeline automation</li>
                         </ul>
                     </div>
                 </div>
@@ -376,12 +381,12 @@
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
                         <h3>AI Operations Trainee</h3>
-                        <p class="company">Xtransmatrix Consulting Services Pvt. Ltd. · Mangalore, India</p>
+                        <p class="company">Xtransmatrix Consulting Services Pvt. Ltd. (Infinitus Systems, Inc., USA) · Mangalore, India</p>
                         <p class="date">NOV 2025 - FEB 2026</p>
                         <ul>
-                            <li>Supported a US-based Healthcare AI Operations framework using HITL processes, auditing 10,000+ model outputs</li>
-                            <li>Performed data validation and automated intent classification, boosting training-data accuracy by 18%</li>
-                            <li>Processed conversational datasets to help correct model bias, hallucinations, and alignment conflicts</li>
+                            <li data-i18n="expAI1">Supported a US-based healthcare AI workflow through HITL review, auditing 10,000+ model outputs</li>
+                            <li data-i18n="expAI2">Performed data validation and intent classification, contributing to an 18% improvement in training-data accuracy</li>
+                            <li data-i18n="expAI3">Reviewed conversational datasets for bias, hallucinations, and alignment issues</li>
                         </ul>
                     </div>
                 </div>
@@ -393,9 +398,9 @@
                         <p class="company">Kakunje Software Pvt. Ltd. · Mangalore, India</p>
                         <p class="date">MAR 2025 - JUN 2025</p>
                         <ul>
-                            <li>Engineered full-stack web architectures using React, Node.js/Express, Python, and MySQL</li>
-                            <li>Designed secure REST APIs and Chart.js visualisations for real-time metrics</li>
-                            <li>Improved page-load performance by 25% through indexing, query optimisation, and asset compression</li>
+                            <li data-i18n="expFull1">Built full-stack applications using React, Node.js/Express, Python, and MySQL</li>
+                            <li data-i18n="expFull2">Designed REST APIs and Chart.js analytics</li>
+                            <li data-i18n="expFull3">Improved page-load performance by 25% through database-query and static-asset optimisation</li>
                         </ul>
                     </div>
                 </div>
@@ -406,7 +411,7 @@
     <!-- Certifications Section -->
     <section class="certifications">
         <div class="container">
-            <h2 class="section-title">Certifications</h2>
+            <h2 class="section-title" data-i18n="certificationsTitle">Certifications</h2>
             <div class="certifications-grid">
                 <div class="cert-card">
                     <i class="fas fa-certificate"></i>
@@ -416,36 +421,36 @@
                 <div class="cert-card">
                     <i class="fas fa-certificate"></i>
                     <h3>AI Foundations Associate</h3>
-                    <p>Oracle University, 09/22/25</p>
+                    <p>Oracle University</p>
                 </div>
                 <div class="cert-card">
                     <i class="fas fa-certificate"></i>
                     <h3>Getting started with Amazon Web Services</h3>
-                    <p>09/01/24</p>
+                    <p>Amazon Web Services</p>
                 </div>
                 <div class="cert-card">
                     <i class="fas fa-certificate"></i>
                     <h3>Big Data 101</h3>
-                    <p>09/01/24</p>
+                    <p>IBM Cognitive Class</p>
                 </div>
                 <div class="cert-card">
                     <i class="fas fa-certificate"></i>
                     <h3>Training on .NET Framework</h3>
-                    <p>09/01/24</p>
+                    <p>Enterprise Software Suite</p>
                 </div>
             </div>
             <div style="text-align: center; margin-top: 2rem;">
-                <a href="https://drive.google.com/drive/folders/10fIwZ8-SW7vOO4pPVIvu0zVverv94uJE" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit My Certificates</a>
+                <a href="https://drive.google.com/drive/folders/10fIwZ8-SW7vOO4pPVIvu0zVverv94uJE" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="certificatesVisit">Visit My Certificates</a>
             </div>
             <div class="detail-box research-box">
-                <h3>Research Publication</h3>
+                <h3 data-i18n="researchTitle">Research Publication</h3>
                 <p><strong>“A Comparative Study of Language Model Approaches for Efficient Vaccine Information Dissemination Through Chatbot”</strong></p>
                 <p>Infinity Publication · Dec 2024 · ISBN: 978-93-89476-67-5 · DOI: 10.25215/9389476674.01</p>
             </div>
             <div class="detail-box research-box">
-                <h3>Activities & Interests</h3>
+                <h3 data-i18n="activitiesTitle">Activities & Interests</h3>
                 <p>Lions Club International (Active Member, 2026-Present) · Bharat Scouts & Guides (2017-2019) · Junior Red Cross (2015-2017)</p>
-                <p>Interests: Technical literature, cycling and sports, music, news, and movies.</p>
+                <p data-i18n="activitiesInterests">Interests: Technical literature, cycling and sports, music, news, and movies.</p>
             </div>
         </div>
     </section>
@@ -453,27 +458,27 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2 class="section-title">Let's Get In Touch</h2>
+            <h2 class="section-title" data-i18n="contactTitle">Let's Get In Touch</h2>
             <div class="contact-content">
                 <div class="contact-info">
                     <div class="info-item">
                         <i class="fas fa-phone"></i>
                         <div>
-                            <h3>Phone</h3>
+                            <h3 data-i18n="contactPhone">Phone</h3>
                             <p><a href="tel:+918590788303">+91 8590788303</a></p>
                         </div>
                     </div>
                     <div class="info-item">
                         <i class="fas fa-envelope"></i>
                         <div>
-                            <h3>Email</h3>
+                            <h3 data-i18n="contactEmail">Email</h3>
                             <p><a href="mailto:mkadarsh0105@gmail.com">mkadarsh0105@gmail.com</a></p>
                         </div>
                     </div>
                     <div class="info-item">
                         <i class="fas fa-map-marker-alt"></i>
                         <div>
-                            <h3>Location</h3>
+                            <h3 data-i18n="contactLocation">Location</h3>
                             <p>Kasaragod, Kerala, India 671531</p>
                         </div>
                     </div>
@@ -481,18 +486,18 @@
 
                 <form class="contact-form" id="contactForm">
                     <div class="form-group">
-                        <input type="text" placeholder="Your Name" required>
+                        <input type="text" placeholder="Your Name" data-i18n-placeholder="formName" required>
                     </div>
                     <div class="form-group">
-                        <input type="email" placeholder="Your Email" required>
+                        <input type="email" placeholder="Your Email" data-i18n-placeholder="formEmail" required>
                     </div>
                     <div class="form-group">
-                        <input type="text" placeholder="Subject">
+                        <input type="text" placeholder="Subject" data-i18n-placeholder="formSubject">
                     </div>
                     <div class="form-group">
-                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <textarea placeholder="Your Message" data-i18n-placeholder="formMessage" rows="5" required></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="formSend">Send Message</button>
                 </form>
             </div>
         </div>

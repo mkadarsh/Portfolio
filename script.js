@@ -1,4 +1,132 @@
 // ===========================
+// Language Toggle
+// ===========================
+const japaneseTranslations = {
+    navHome: 'ホーム',
+    navAbout: 'プロフィール',
+    navSkills: 'スキル',
+    navProjects: 'プロジェクト',
+    navExperience: '経歴',
+    navContact: 'お問い合わせ',
+    heroGreeting: 'こんにちは、',
+    heroSubtitle: 'AI安全性・評価 | 生成AI | 因果AI | フルスタック開発',
+    heroDescription: 'LLMの安全性評価、敵対的レッドチーミング、Human-in-the-loop AI運用、機械学習、API駆動型アプリケーション開発を経験したAI・ソフトウェア専門家です。',
+    heroWork: '実績を見る',
+    heroResume: '履歴書をダウンロード',
+    heroContact: '連絡する',
+    aboutTitle: 'プロフィール',
+    aboutOne: 'LLM評価、ソフトウェア品質、機械学習、フルスタック開発に注力するAI・ソフトウェア専門家です。定義された基準に基づいてモデルの挙動を評価し、多言語プロンプトを分析し、失敗パターンを記録し、API駆動型アプリケーションを開発しています。',
+    aboutTwo: 'プロジェクトでは、個別価格設定のための因果推論、定量ファイナンス向けマルチモーダル予測、検索拡張AIシステム、本番Webプラットフォームを扱っています。複雑な技術課題を、信頼性が高く測定可能なソリューションに変換することを得意としています。',
+    aboutFocus: '分析的思考、品質保証、信頼性の高いAIシステムに注力しています。',
+    statProjects: '主なプロジェクト',
+    statRoles: '職務経験',
+    statPublication: '研究論文',
+    educationTitle: '学歴',
+    locationTitle: '所在地・言語',
+    skillsTitle: '技術スキル',
+    skillProgramming: 'プログラミング言語',
+    skillWeb: 'Web技術',
+    skillDatabases: 'データベース',
+    skillSafety: 'AI安全性・評価',
+    skillGenerative: '生成AI・自然言語処理',
+    skillML: '機械学習・データ',
+    skillCausal: '因果AI・クオンツファイナンス',
+    skillCloud: 'データベース・クラウド・ツール',
+    skillSoft: 'ソフトスキル',
+    projectsTitle: '主なプロジェクト',
+    projectEcono: 'Double Machine Learningを用いて個人別の処置効果を推定し、予算制約の下でパーソナライズされた割引配分を最適化する因果AIプラットフォームです。',
+    projectQuant: 'L2オーダーブックデータと金融ニュース感情を組み合わせ、Temporal Fusion Transformerを使用して短期的な市場動向を予測する定量ファイナンスプロトタイプです。',
+    projectAgentic: 'LangGraphのWriter-Criticワークフローに、自動批評・再生成ガードレール、JWT認証、Dockerデプロイを組み込んだドキュメントレビューシステムです。',
+    projectTutor: '会話メモリ、ベクトル検索アダプター、根拠のないプロンプトへのフォールバック処理を備えたコンテキスト対応チューターです。',
+    projectCafe: 'メニュー閲覧、リアルタイムな注文同期、決済連携を備えたQRコードベースの注文プラットフォームです。',
+    projectManufacturing: '在庫、バッチ処理、スタッフシフト、注文ワークフロー、ビジュアル分析を管理するポータルです。',
+    projectVacci: '医療情報源を活用し、ワクチンに関する質問に回答する検索拡張型チャットボットです。',
+    experienceTitle: '職務経歴',
+    expMercor1: 'マラヤーラム語のスクリプトとコードスイッチングを含むマルチターンプロンプトでLLMの安全性を検証',
+    expMercor2: '有害コンテンツの失敗、セキュリティリスク、過剰拒否を含む応答ペアを評価',
+    expMercor3: '論理的な失敗、応答の不整合、挙動の逸脱を簡潔な英語評価メモとして記録',
+    expData1: 'Python/scikit-learnによる予測パイプラインを開発し、予測精度を28%向上',
+    expData2: '100万件以上のデータに対してデータクリーニング、特徴量エンジニアリング、探索的データ分析を自動化し、特徴量抽出時間を30%削減',
+    expData3: 'PyTorch/TensorFlowで予測モデルを構築し、MAEを18%削減',
+    expData4: 'FastAPIとDockerにモデルを統合',
+    expGen1: 'Python、RAG、埋め込み、LangChain、Hugging Face、PyTorchを使用したLLMワークフローを構築',
+    expGen2: 'AIパイプラインの自動化に貢献',
+    expAI1: 'HITLレビューを通じて米国のヘルスケアAIワークフローを支援し、1万件以上のモデル出力を監査',
+    expAI2: 'データ検証と意図分類を実施し、学習データの精度向上に18%寄与',
+    expAI3: '会話データセットのバイアス、ハルシネーション、アラインメント課題をレビュー',
+    expFull1: 'React、Node.js/Express、Python、MySQLを使用したフルスタックアプリケーションを構築',
+    expFull2: 'REST APIとChart.jsによる分析機能を設計',
+    expFull3: 'データベースクエリと静的アセットの最適化により、ページ読み込み速度を25%改善',
+    certificationsTitle: '資格・認定',
+    certificatesVisit: '資格一覧を見る',
+    researchTitle: '研究論文',
+    activitiesTitle: '活動・趣味',
+    activitiesInterests: '趣味：技術文献の学習・研究、サイクリング・スポーツ、音楽、ニュース、映画。',
+    contactTitle: 'お問い合わせ',
+    contactPhone: '電話',
+    contactEmail: 'メール',
+    contactLocation: '所在地',
+    formName: 'お名前',
+    formEmail: 'メールアドレス',
+    formSubject: '件名',
+    formMessage: 'メッセージ',
+    formSend: '送信'
+};
+
+document.querySelectorAll('[data-i18n]').forEach(element => {
+    element.dataset.enText = element.textContent.trim();
+});
+
+document.querySelectorAll('[data-i18n-placeholder]').forEach(element => {
+    element.dataset.enPlaceholder = element.getAttribute('placeholder');
+});
+
+function applyLanguage(language) {
+    const isJapanese = language === 'ja';
+    document.documentElement.lang = isJapanese ? 'ja' : 'en';
+
+    document.querySelectorAll('[data-i18n]').forEach(element => {
+        const key = element.dataset.i18n;
+        element.textContent = isJapanese && japaneseTranslations[key]
+            ? japaneseTranslations[key]
+            : element.dataset.enText;
+    });
+
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(element => {
+        const key = element.dataset.i18nPlaceholder;
+        element.setAttribute(
+            'placeholder',
+            isJapanese && japaneseTranslations[key] ? japaneseTranslations[key] : element.dataset.enPlaceholder
+        );
+    });
+
+    document.querySelectorAll('.language-option').forEach(button => {
+        const active = button.dataset.language === language;
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', String(active));
+    });
+
+    document.title = isJapanese
+        ? 'Adarsh M K - AI安全性・フルスタック専門家'
+        : 'Adarsh M K - AI Safety & Full-Stack Professional';
+
+    const description = document.querySelector('meta[name="description"]');
+    if (description) {
+        description.content = isJapanese
+            ? 'Adarsh M K - AI安全性・評価、生成AI、因果AI、フルスタック開発の専門家'
+            : 'Adarsh M K - AI safety and evaluation, generative AI, causal AI, and full-stack development professional.';
+    }
+
+    localStorage.setItem('portfolio-language', language);
+}
+
+document.querySelectorAll('.language-option').forEach(button => {
+    button.addEventListener('click', () => applyLanguage(button.dataset.language));
+});
+
+applyLanguage(localStorage.getItem('portfolio-language') || 'en');
+
+// ===========================
 // Mobile Menu Toggle
 // ===========================
 const hamburger = document.getElementById('hamburger');
@@ -47,12 +175,19 @@ if (contactForm) {
 
         // Validate form
         if (!name || !email || !message) {
-            alert('Please fill in all required fields');
+            alert(document.documentElement.lang === 'ja'
+                ? '必須項目をすべて入力してください'
+                : 'Please fill in all required fields');
             return;
         }
 
         // Create mailto link
-        const mailtoLink = `mailto:mkadarsh0105@gmail.com?subject=${encodeURIComponent(subject || 'Portfolio Inquiry')}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`)}`;
+        const defaultSubject = document.documentElement.lang === 'ja'
+            ? 'ポートフォリオへのお問い合わせ'
+            : 'Portfolio Inquiry';
+        const nameLabel = document.documentElement.lang === 'ja' ? 'お名前' : 'Name';
+        const emailLabel = document.documentElement.lang === 'ja' ? 'メールアドレス' : 'Email';
+        const mailtoLink = `mailto:mkadarsh0105@gmail.com?subject=${encodeURIComponent(subject || defaultSubject)}&body=${encodeURIComponent(`${nameLabel}: ${name}\n${emailLabel}: ${email}\n\n${message}`)}`;
 
         // Open mailto
         window.location.href = mailtoLink;
