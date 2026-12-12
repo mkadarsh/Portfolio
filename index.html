@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Adarsh M K - AI safety and evaluation, generative AI, causal AI, and full-stack development professional.">
-    <title>Adarsh M K - AI Safety & Full-Stack Professional</title>
+    <meta name="description" content="Adarsh M K - AI and ML engineer specialising in generative AI, software systems, data pipelines, and AI safety.">
+    <title>Adarsh M K - AI & ML Engineer</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -13,9 +14,9 @@
     <nav class="navbar">
         <div class="container">
             <div class="nav-wrapper">
-                <div class="logo">
-                    <span class="logo-text">AMK</span>
-                </div>
+                <a class="logo" href="#home" aria-label="Adarsh M K home">
+                    <img src="assets/logo.png" alt="Adarsh M K logo">
+                </a>
                 <ul class="nav-menu" id="navMenu">
                     <li><a href="#home" class="nav-link" data-i18n="navHome">Home</a></li>
                     <li><a href="#about" class="nav-link" data-i18n="navAbout">About</a></li>
@@ -43,14 +44,14 @@
             <div class="hero-content">
                 <div class="hero-text">
                     <h1><span data-i18n="heroGreeting">Hi, I'm</span> <span class="highlight">Adarsh M K</span></h1>
-                    <p class="subtitle" data-i18n="heroSubtitle">AI Safety & Evaluation | Generative AI | Causal AI | Full-Stack Development</p>
+                    <p class="subtitle" data-i18n="heroSubtitle">AI & ML Engineer | Software Systems & Data Pipelines</p>
                     <p class="description" data-i18n="heroDescription">
-                        AI and software professional experienced in LLM safety evaluation, adversarial red teaming,
-                        human-in-the-loop AI operations, machine learning, and API-driven application development.
+                        AI and software professional experienced in generative AI, machine learning, LLM safety evaluation,
+                        human-in-the-loop operations, API-driven applications, and full-stack development.
                     </p>
                     <div class="cta-buttons">
                         <a href="#projects" class="btn btn-primary" data-i18n="heroWork">View My Work</a>
-                        <a href="Adarsh_M_K_Resume.pdf" class="btn btn-secondary" download data-i18n="heroResume">Download Resume</a>
+                        <a href="Adarsh_MK_Resume.pdf" class="btn btn-secondary" download data-i18n="heroResume">Download Resume</a>
                         <a href="#contact" class="btn btn-secondary" data-i18n="heroContact">Get In Touch</a>
                     </div>
                     <div class="social-links">
@@ -86,25 +87,25 @@
             <div class="about-content">
                 <div class="about-text">
                     <p data-i18n="aboutOne">
-                        I'm an AI and software professional focused on LLM evaluation, software quality, machine learning,
-                        and full-stack development. I evaluate model behaviour against defined criteria, analyse multilingual
-                        prompts, document failure patterns, and build API-driven applications.
+                    I'm an AI and software professional combining practical experience in AI engineering, full-stack
+                    development, AI product evaluation, and digital marketing. I build API-driven applications,
+                    develop generative AI and machine-learning workflows, and evaluate AI-powered products.
                     </p>
                     <p data-i18n="aboutTwo">
-                        My project work spans causal inference for personalised pricing, multimodal forecasting for quantitative
-                        finance, retrieval-augmented AI systems, and production web platforms. I enjoy turning complex
-                        technical problems into reliable, measurable solutions.
+                    My work spans RAG and agentic AI systems, causal inference, multimodal forecasting, industrial
+                    safety monitoring, and production web platforms. I bring a cross-functional approach suited to
+                    AI systems, technical sales, digital transformation, and quality-focused engineering.
                     </p>
                     <p>
                         <strong data-i18n="aboutFocus">Focused on analytical reasoning, quality assurance, and reliable AI systems.</strong>
                     </p>
                     <div class="about-stats">
                         <div class="stat">
-                            <h3>7</h3>
+                            <h3>8</h3>
                             <p data-i18n="statProjects">Selected Projects</p>
                         </div>
                         <div class="stat">
-                            <h3>5</h3>
+                            <h3>6</h3>
                             <p data-i18n="statRoles">Professional Roles</p>
                         </div>
                         <div class="stat">
@@ -128,6 +129,7 @@
                         <p><strong>📍</strong> Kasaragod, Kerala, India 671531</p>
                         <ul class="languages">
                             <li>🇬🇧 English (Advanced)</li>
+                            <li>🇯🇵 Japanese (Beginner) N5</li>
                             <li>🇮🇳 Malayalam (Native)</li>
                             <li>🇮🇳 Hindi (Upper Intermediate)</li>
                             <li>🇮🇳 Kannada (Upper Intermediate)</li>
@@ -265,12 +267,31 @@
             <h2 class="section-title" data-i18n="projectsTitle">Selected Projects</h2>
             <div class="projects-grid">
                 <div class="project-card">
+                    <div class="project-image"><div class="project-icon"><i class="fas fa-bullhorn"></i></div></div>
+                    <div class="project-content">
+                        <h3>InPilot - AI Marketing & SaaS Platform</h3>
+                        <p class="project-date">Generative AI & SaaS</p>
+                        <p class="project-description" data-i18n="projectInPilot">Subscription-based AI marketing platform for strategy, content generation, social media management, advertising recommendations, and performance analytics.</p>
+                        <div class="project-tech"><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>LangGraph</span><span>Celery</span><span>Redis</span><span>Stripe</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"><div class="project-icon"><i class="fas fa-hard-hat"></i></div></div>
+                    <div class="project-content">
+                        <h3>SafeSight AI - Industrial Safety Monitoring</h3>
+                        <p class="project-date">Computer Vision & Safety</p>
+                        <p class="project-description" data-i18n="projectSafeSight">AI safety-auditing platform that detects PPE violations and workplace hazards, producing visual evidence and human-reviewable safety events.</p>
+                        <div class="project-tech"><span>React</span><span>TypeScript</span><span>Node.js</span><span>Gemini API</span><span>PostgreSQL</span><span>Tailwind CSS</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
                     <div class="project-image"><div class="project-icon"><i class="fas fa-chart-line"></i></div></div>
                     <div class="project-content">
                         <h3>EconoCausal - Causal AI for Dynamic Pricing</h3>
                         <p class="project-date">Causal AI</p>
                         <p class="project-description" data-i18n="projectEcono">Causal AI platform using Double Machine Learning to estimate individual treatment effects and optimise personalised discount allocation under budget constraints.</p>
                         <div class="project-tech"><span>Python</span><span>EconML</span><span>DoWhy</span><span>FastAPI</span><span>React</span><span>Plotly</span></div>
+                        <a href="https://github.com/mkadarsh/-EconoCausal---Dynamic-Pricing-via-Double-Machine-Learning" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>                    
                     </div>
                 </div>
                 <div class="project-card">
@@ -280,6 +301,7 @@
                         <p class="project-date">Quantitative Finance</p>
                         <p class="project-description" data-i18n="projectQuant">Multimodal quantitative finance prototype combining L2 order-book data and financial-news sentiment to forecast short-term market movements.</p>
                         <div class="project-tech"><span>PyTorch</span><span>TFT</span><span>FinBERT</span><span>Apache Kafka</span><span>FastAPI</span><span>Docker</span></div>
+                        <a href="https://github.com/mkadarsh/-QuantFormer-Multimodal-Order-Book-Sentiment-Transformer-Sub1" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>                    
                     </div>
                 </div>
                 <div class="project-card">
@@ -289,6 +311,7 @@
                         <p class="project-date">Agentic AI</p>
                         <p class="project-description" data-i18n="projectAgentic">LangGraph Writer-Critic workflow with automated critique-and-rewrite guardrails, JWT authentication, and Docker deployment.</p>
                         <div class="project-tech"><span>FastAPI</span><span>LangGraph</span><span>Next.js</span><span>PostgreSQL</span><span>Docker</span></div>
+                        <a href="https://github.com/mkadarsh/Agentic-AI-Document-Project" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>                    
                     </div>
                 </div>
                 <div class="project-card">
@@ -298,15 +321,16 @@
                         <p class="project-date">Generative AI</p>
                         <p class="project-description" data-i18n="projectTutor">Context-aware tutoring with conversational memory, vector-search adapters, and fallback handling for ungrounded prompts.</p>
                         <div class="project-tech"><span>FastAPI</span><span>LlamaIndex</span><span>LangChain</span><span>React</span><span>PostgreSQL</span><span>ChromaDB</span><span>Pinecone</span></div>
+                        <a href="https://github.com/mkadarsh/Generative-AI-Tutor-Adaptive-Learning-Platform" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>                    
                     </div>
                 </div>
                 <div class="project-card">
                     <div class="project-image"><div class="project-icon"><i class="fas fa-utensils"></i></div></div>
                     <div class="project-content">
-                        <h3>SmartCafe Web Ecosystem</h3>
-                        <p class="project-description" data-i18n="projectCafe">QR-based ordering platform with menu access, real-time order synchronisation, and payment integration.</p>
-                        <div class="project-tech"><span>React.js</span><span>Tailwind CSS</span><span>FastAPI</span><span>MongoDB</span><span>Socket.IO</span></div>
-                        <a href="https://github.com/mkadarsh/SmartCafe" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>
+                        <h3>DigiCanteen - Digital Canteen Management</h3>
+                        <p class="project-date">Mobile-First Platform</p>
+                        <p class="project-description" data-i18n="projectDigiCanteen">Digital pre-ordering platform with multi-outlet management, payment verification, QR pickup tokens, role-based administration, and reporting.</p>
+                        <div class="project-tech"><span>React</span><span>TypeScript</span><span>Node.js</span><span>Express.js</span><span>MySQL</span></div>
                     </div>
                 </div>
                 <div class="project-card">
@@ -318,14 +342,6 @@
                         <a href="https://github.com/mkadarsh/Manufacturing-Company-Management-System" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>
                     </div>
                 </div>
-                <div class="project-card">
-                    <div class="project-image"><div class="project-icon"><i class="fas fa-robot"></i></div></div>
-                    <div class="project-content">
-                        <h3>VacciBot - Intelligent Healthcare Chatbot</h3>
-                        <p class="project-description" data-i18n="projectVacci">Retrieval-augmented chatbot that answers vaccine-information queries using medical knowledge sources.</p>
-                        <div class="project-tech"><span>Python</span><span>LangChain</span><span>ChromaDB</span><span>Quart</span><span>React</span></div>
-                    </div>
-                </div>
             </div>
         </div>
     </section>
@@ -335,6 +351,19 @@
         <div class="container">
             <h2 class="section-title" data-i18n="experienceTitle">Work Experience</h2>
             <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Quality Assurance & Digital Marketing Associate</h3>
+                        <p class="company">Cogniversity AI · Remote</p>
+                        <p class="date">NOV 2026 - PRESENT</p>
+                        <ul>
+                            <li data-i18n="expQA1">Test an AI-powered learning platform through structured user acceptance testing and validate course-generation workflows</li>
+                            <li data-i18n="expQA2">Evaluate AI-generated outputs, document functional issues, and support product quality and release readiness</li>
+                            <li data-i18n="expQA3">Create promotional videos, posters, and marketing content for product awareness and digital marketing</li>
+                        </ul>
+                    </div>
+                </div>
                 <div class="timeline-item">
                     <div class="timeline-marker"></div>
                     <div class="timeline-content">
@@ -415,28 +444,43 @@
             <div class="certifications-grid">
                 <div class="cert-card">
                     <i class="fas fa-certificate"></i>
-                    <h3>Microsoft Azure AI Essentials Professional</h3>
+                    <h3>Microsoft AI for Electronics</h3>
                     <p>Microsoft</p>
                 </div>
                 <div class="cert-card">
                     <i class="fas fa-certificate"></i>
-                    <h3>AI Foundations Associate</h3>
-                    <p>Oracle University</p>
+                    <h3>Microsoft AI in Manufacturing</h3>
+                    <p>Microsoft</p>
                 </div>
                 <div class="cert-card">
                     <i class="fas fa-certificate"></i>
-                    <h3>Getting started with Amazon Web Services</h3>
+                    <h3>Business Intelligence & Analytics</h3>
+                    <p>Saylor University</p>
+                </div>
+                <div class="cert-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>AI Data Engineer Certificate Programme</h3>
+                    <p>Professional Certificate</p>
+                </div>
+                <div class="cert-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Oracle AI Foundations Associate</h3>
+                    <p>Oracle</p>
+                </div>
+                <div class="cert-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Mastering Power BI</h3>
+                    <p>Data Analysis & Dashboard Creation</p>
+                </div>
+                <div class="cert-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>AWS Getting Started</h3>
                     <p>Amazon Web Services</p>
                 </div>
                 <div class="cert-card">
                     <i class="fas fa-certificate"></i>
                     <h3>Big Data 101</h3>
-                    <p>IBM Cognitive Class</p>
-                </div>
-                <div class="cert-card">
-                    <i class="fas fa-certificate"></i>
-                    <h3>Training on .NET Framework</h3>
-                    <p>Enterprise Software Suite</p>
+                    <p>IBM</p>
                 </div>
             </div>
             <div style="text-align: center; margin-top: 2rem;">

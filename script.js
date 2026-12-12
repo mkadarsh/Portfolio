@@ -9,14 +9,14 @@ const japaneseTranslations = {
     navExperience: '経歴',
     navContact: 'お問い合わせ',
     heroGreeting: 'こんにちは、',
-    heroSubtitle: 'AI安全性・評価 | 生成AI | 因果AI | フルスタック開発',
+    heroSubtitle: 'AI・MLエンジニア | ソフトウェアシステム・データパイプライン',
     heroDescription: 'LLMの安全性評価、敵対的レッドチーミング、Human-in-the-loop AI運用、機械学習、API駆動型アプリケーション開発を経験したAI・ソフトウェア専門家です。',
     heroWork: '実績を見る',
     heroResume: '履歴書をダウンロード',
     heroContact: '連絡する',
     aboutTitle: 'プロフィール',
-    aboutOne: 'LLM評価、ソフトウェア品質、機械学習、フルスタック開発に注力するAI・ソフトウェア専門家です。定義された基準に基づいてモデルの挙動を評価し、多言語プロンプトを分析し、失敗パターンを記録し、API駆動型アプリケーションを開発しています。',
-    aboutTwo: 'プロジェクトでは、個別価格設定のための因果推論、定量ファイナンス向けマルチモーダル予測、検索拡張AIシステム、本番Webプラットフォームを扱っています。複雑な技術課題を、信頼性が高く測定可能なソリューションに変換することを得意としています。',
+    aboutOne: 'AIエンジニアリング、フルスタック開発、AI製品評価、デジタルマーケティングを実践してきたAI・ソフトウェア専門家です。API駆動型アプリケーションや生成AI・機械学習ワークフローの構築、AI製品の評価を行っています。',
+    aboutTwo: 'RAG・エージェント型AI、因果推論、マルチモーダル予測、産業安全監視、本番Webプラットフォームを開発しています。AIシステム、技術営業、デジタルトランスフォーメーション、品質重視のエンジニアリングに取り組めるクロスファンクショナルな実践経験があります。',
     aboutFocus: '分析的思考、品質保証、信頼性の高いAIシステムに注力しています。',
     statProjects: '主なプロジェクト',
     statRoles: '職務経験',
@@ -34,6 +34,9 @@ const japaneseTranslations = {
     skillCloud: 'データベース・クラウド・ツール',
     skillSoft: 'ソフトスキル',
     projectsTitle: '主なプロジェクト',
+    projectInPilot: '戦略立案、コンテンツ生成、ソーシャルメディア管理、広告推奨、パフォーマンス分析を提供するサブスクリプション型AIマーケティング・SaaSプラットフォームです。',
+    projectSafeSight: 'PPE違反や職場の危険を検出し、視覚的な証拠と人による確認が必要な安全イベントを生成する産業安全監視プラットフォームです。',
+    projectDigiCanteen: '複数店舗管理、決済確認、QRピックアップトークン、ロールベース管理、レポート機能を備えたモバイル向けデジタル事前注文プラットフォームです。',
     projectEcono: 'Double Machine Learningを用いて個人別の処置効果を推定し、予算制約の下でパーソナライズされた割引配分を最適化する因果AIプラットフォームです。',
     projectQuant: 'L2オーダーブックデータと金融ニュース感情を組み合わせ、Temporal Fusion Transformerを使用して短期的な市場動向を予測する定量ファイナンスプロトタイプです。',
     projectAgentic: 'LangGraphのWriter-Criticワークフローに、自動批評・再生成ガードレール、JWT認証、Dockerデプロイを組み込んだドキュメントレビューシステムです。',
@@ -45,6 +48,9 @@ const japaneseTranslations = {
     expMercor1: 'マラヤーラム語のスクリプトとコードスイッチングを含むマルチターンプロンプトでLLMの安全性を検証',
     expMercor2: '有害コンテンツの失敗、セキュリティリスク、過剰拒否を含む応答ペアを評価',
     expMercor3: '論理的な失敗、応答の不整合、挙動の逸脱を簡潔な英語評価メモとして記録',
+    expQA1: '構造化されたユーザー受入テストを通じてAI学習プラットフォームを検証し、コース生成ワークフローを確認',
+    expQA2: 'AI生成出力を評価し、機能上の問題を記録して製品品質とリリース準備を支援',
+    expQA3: '製品認知とデジタルマーケティングを支援するプロモーション動画、ポスター、マーケティングコンテンツを制作',
     expData1: 'Python/scikit-learnによる予測パイプラインを開発し、予測精度を28%向上',
     expData2: '100万件以上のデータに対してデータクリーニング、特徴量エンジニアリング、探索的データ分析を自動化し、特徴量抽出時間を30%削減',
     expData3: 'PyTorch/TensorFlowで予測モデルを構築し、MAEを18%削減',
@@ -107,14 +113,14 @@ function applyLanguage(language) {
     });
 
     document.title = isJapanese
-        ? 'Adarsh M K - AI安全性・フルスタック専門家'
-        : 'Adarsh M K - AI Safety & Full-Stack Professional';
+        ? 'Adarsh M K - AI・MLエンジニア'
+        : 'Adarsh M K - AI & ML Engineer';
 
     const description = document.querySelector('meta[name="description"]');
     if (description) {
         description.content = isJapanese
-            ? 'Adarsh M K - AI安全性・評価、生成AI、因果AI、フルスタック開発の専門家'
-            : 'Adarsh M K - AI safety and evaluation, generative AI, causal AI, and full-stack development professional.';
+            ? 'Adarsh M K - 生成AI、ソフトウェアシステム、データパイプライン、AI安全性を専門とするAI・MLエンジニア'
+            : 'Adarsh M K - AI and ML engineer specialising in generative AI, software systems, data pipelines, and AI safety.';
     }
 
     localStorage.setItem('portfolio-language', language);

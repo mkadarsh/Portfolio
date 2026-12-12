@@ -65,15 +65,15 @@ a {
 }
 
 .logo {
-    font-size: 1.5rem;
-    font-weight: bold;
+    display: flex;
+    align-items: center;
 }
 
-.logo-text {
-    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+.logo img {
+    display: block;
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
 }
 
 .nav-menu {
