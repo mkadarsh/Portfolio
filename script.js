@@ -9,13 +9,13 @@ const japaneseTranslations = {
     navExperience: '経歴',
     navContact: 'お問い合わせ',
     heroGreeting: 'こんにちは、',
-    heroSubtitle: 'AI・MLエンジニア | ソフトウェアシステム・データパイプライン',
-    heroDescription: 'LLMの安全性評価、敵対的レッドチーミング、Human-in-the-loop AI運用、機械学習、API駆動型アプリケーション開発を経験したAI・ソフトウェア専門家です。',
+    heroSubtitle: 'AI・MLエンジニア | 営業・マーケティング | ソフトウェアシステム',
+    heroDescription: '生成AI、機械学習、LLMの安全性評価、Human-in-the-loop運用、API駆動型アプリケーション、フルスタック開発、デジタルマーケティングを経験したAI・ソフトウェア専門家です。',
     heroWork: '実績を見る',
     heroResume: '履歴書をダウンロード',
     heroContact: '連絡する',
     aboutTitle: 'プロフィール',
-    aboutOne: 'AIエンジニアリング、フルスタック開発、AI製品評価、デジタルマーケティングを実践してきたAI・ソフトウェア専門家です。API駆動型アプリケーションや生成AI・機械学習ワークフローの構築、AI製品の評価を行っています。',
+    aboutOne: 'AIエンジニアリング、フルスタック開発、AI製品評価、デジタルマーケティング、営業を実践してきたAI・ソフトウェア専門家です。API駆動型アプリケーションや生成AI・機械学習ワークフローを構築し、技術製品の価値を効果的に伝えています。',
     aboutTwo: 'RAG・エージェント型AI、因果推論、マルチモーダル予測、産業安全監視、本番Webプラットフォームを開発しています。AIシステム、技術営業、デジタルトランスフォーメーション、品質重視のエンジニアリングに取り組めるクロスファンクショナルな実践経験があります。',
     aboutFocus: '分析的思考、品質保証、信頼性の高いAIシステムに注力しています。',
     statProjects: '主なプロジェクト',
@@ -32,6 +32,7 @@ const japaneseTranslations = {
     skillML: '機械学習・データ',
     skillCausal: '因果AI・クオンツファイナンス',
     skillCloud: 'データベース・クラウド・ツール',
+    skillSales: '営業・マーケティング',
     skillSoft: 'ソフトスキル',
     projectsTitle: '主なプロジェクト',
     projectInPilot: '戦略立案、コンテンツ生成、ソーシャルメディア管理、広告推奨、パフォーマンス分析を提供するサブスクリプション型AIマーケティング・SaaSプラットフォームです。',
@@ -113,14 +114,14 @@ function applyLanguage(language) {
     });
 
     document.title = isJapanese
-        ? 'Adarsh M K - AI・MLエンジニア'
-        : 'Adarsh M K - AI & ML Engineer';
+        ? 'Adarsh M K - AI・営業・マーケティング専門家'
+        : 'Adarsh M K - AI, Sales & Marketing Professional';
 
     const description = document.querySelector('meta[name="description"]');
     if (description) {
         description.content = isJapanese
-            ? 'Adarsh M K - 生成AI、ソフトウェアシステム、データパイプライン、AI安全性を専門とするAI・MLエンジニア'
-            : 'Adarsh M K - AI and ML engineer specialising in generative AI, software systems, data pipelines, and AI safety.';
+            ? 'Adarsh M K - AI・ML、営業、マーケティング、デジタル製品を専門とする専門家'
+            : 'Adarsh M K - AI and ML engineer, sales and marketing professional, and digital product specialist.';
     }
 
     localStorage.setItem('portfolio-language', language);
