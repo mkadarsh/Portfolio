@@ -358,6 +358,9 @@ window.addEventListener('resize', debounce(() => {
     if (window.innerWidth > 768) {
         navMenu.style.display = 'flex';
         hamburger.classList.remove('active');
+    } else {
+        navMenu.style.display = 'none';
+        hamburger.classList.remove('active');
     }
 }, 250));
 
