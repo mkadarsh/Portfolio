@@ -94,6 +94,13 @@ function applyLanguage(language) {
     const isJapanese = language === 'ja';
     document.documentElement.lang = isJapanese ? 'ja' : 'en';
 
+    const resumeLink = document.querySelector('[data-resume-en][data-resume-ja]');
+    if (resumeLink) {
+        const resumeFile = isJapanese ? resumeLink.dataset.resumeJa : resumeLink.dataset.resumeEn;
+        resumeLink.href = resumeFile;
+        resumeLink.download = resumeFile;
+    }
+
     document.querySelectorAll('[data-i18n]').forEach(element => {
         const key = element.dataset.i18n;
         element.textContent = isJapanese && japaneseTranslations[key]
