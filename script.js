@@ -38,6 +38,7 @@ const japaneseTranslations = {
     skillSoft: 'ソフトスキル',
     projectsTitle: '主なプロジェクト',
     projectGuardian: '開発中のAI監視プラットフォームです。ライブCCTV映像を解析し、不審な行動、不正侵入、暴行、武器を伴う可能性のある脅威、強盗関連の事案を検出することを目指しています。事案を脅威または警告に分類し、リアルタイム通知とエスカレーションのワークフローをサポートします。',
+    projectIntelliMaintain: '機械学習で産業設備の故障を予測し、センサー異常を検知する開発中の予知保全プラットフォームです。説明可能なAIを活用し、計画的な保守判断を支援します。',
     projectInPilot: '戦略立案、コンテンツ生成、ソーシャルメディア管理、広告推奨、パフォーマンス分析を提供するサブスクリプション型AIマーケティング・SaaSプラットフォームです。',
     projectSafeSight: 'PPE違反や職場の危険を検出し、視覚的な証拠と人による確認が必要な安全イベントを生成する産業安全監視プラットフォームです。',
     projectDigiCanteen: '複数店舗管理、決済確認、QRピックアップトークン、ロールベース管理、レポート機能を備えたモバイル向けデジタル事前注文プラットフォームです。',
@@ -217,27 +218,40 @@ if (contactForm) {
 // ===========================
 // Scroll Animation
 // ===========================
-const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -100px 0px'
-};
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-const observer = new IntersectionObserver(function (entries) {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.style.opacity = '1';
-            entry.target.style.transform = 'translateY(0)';
-        }
+if (!prefersReducedMotion) {
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -100px 0px'
+    };
+
+    const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                if (entry.target.classList.contains('section-reveal')) {
+                    entry.target.classList.add('is-visible');
+                } else {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('section:not(.hero)').forEach(section => {
+        section.classList.add('section-reveal');
+        observer.observe(section);
     });
-}, observerOptions);
 
-// Add animation to project cards and skill cards on scroll
-document.querySelectorAll('.project-card, .cert-card, .timeline-item').forEach(el => {
-    el.style.opacity = '0';
-    el.style.transform = 'translateY(20px)';
-    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-    observer.observe(el);
-});
+    document.querySelectorAll('.project-card, .cert-card, .timeline-item').forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+    });
+}
 
 // ===========================
 // Active Navigation Link on Scroll
